@@ -110,6 +110,16 @@ function App(props) {
       >
         {taskList}
       </ul>
+      <footer
+        style={{
+          textAlign: "center",
+          marginTop: "2rem",
+          fontSize: "14px",
+          color: "#666",
+        }}
+      >
+        Project set up on AWS by Hardika
+      </footer>
     </div>
   );
 }
